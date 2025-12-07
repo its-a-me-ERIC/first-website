@@ -1,0 +1,40 @@
+/* Full screen intro container */
+#intro-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff; /* blank background */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+/* Logo style */
+#logo {
+  width: 200px;           /* bigger size */
+  max-width: 35vw;        /* responsive */
+  height: 200px;          /* square for circular shape */
+  max-height: 35vw;       /* responsive */
+  border-radius: 50%;     /* circular logo */
+  object-fit: cover;      /* ensures image fits circle */
+  opacity: 1;
+  transform: translateY(-250px); /* start above screen */
+  animation: drop 1s forwards;   /* drop animation */
+}
+
+/* Drop + bounce animation */
+@keyframes drop {
+  0% { transform: translateY(-250px); }
+  80% { transform: translateY(50vh); }
+  90% { transform: translateY(45vh); } /* bounce up */
+  100% { transform: translateY(50vh); } /* settle */
+}
+
+body
+{
+    background: linear-gradient(to right, white 0%, #f8e5d4 25%, #DEAB81 100%); 
+}
